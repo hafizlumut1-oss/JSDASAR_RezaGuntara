@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // class Employee{
+        //     constructor(firstname){
+        //         this.firstname = firstname;
+        // }
+        //     sayHello(nama){
+        //         console.info(`Hello nama saya ${nama}`);
+        //     }
+        // }
+        // class manager extends Employee{
+        //     constructor(firstname,lastname){
+        //         super(firstname);
+        //         this.lastname = lastname;
+        //     }
+        //     sayBye(nama){
+        //         super.sayHello(nama);
+        //         console.info(`Good bye ${nama}`);
+        //     }
+        // }
+        // const lamira = new manager("harry", "maguire");
+        // lamira.sayBye("Akhtar");
+        // console.info(lamira);
+
+        class Shape {
+            print(){
+                console.info("Paint shape");
+            }
+        }
+
+        class Circle extends Shape{
+            print(){
+                super.print();
+                console.info("paint circle");
+            }
+        }
+        
+        const sirkel = new Circle();
+        sirkel.print()
+    </script>
+</body>
+</html>

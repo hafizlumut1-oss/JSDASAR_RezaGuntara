@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // class cetakNama{
+        //     #name
+        //     #nik
+        //     constructor(name, nik){
+        //         this.#name = name;
+        //         this.#nik = nik;
+        //     }
+        //     get name(){
+        //         return this.#name;
+        //     }
+        //     get nik(){
+        //         return this.#nik;
+        //     }
+        //     set name(value){
+        //         if(value.length < 3){
+        //             console.info("kurang");
+        //         } else {
+        //             this.#name = value;
+        //             console.info(`nama : ${nama1.name}`);
+        //         }
+        //     }
+        //     set nik(value){
+        //         if(value.toString().length < 16){
+        //             console.info("kurang");
+        //         } else {
+        //             this.#nik = value;
+        //             console.info(`nik : ${nama1.nik}`);
+        //         }
+        //     }
+        // }
+        // let nama1 = new cetakNama('A',12345);
+        // console.info(`nama : ${nama1.name} n/nik : ${nama1.nik}`);
+        // nama1.name="Baim";
+        // nama1.nik=12672762;
+        // console.info(`Nama: ${nama1.name}`);
+        // console.info(`Nik: ${nama1.nik}`);
+
+        // class cetakNama{
+        //     #name;
+        //     #nik;
+        //     constructor(name, nik){
+        //         this.#name = name;
+        //         this.#nik = nik;
+        //     }
+        //     get name(){
+        //         return this.#name = name;
+        //     }
+        //     set name(value){
+        //         return this.#name = value;
+        //     }
+        //     #sayHello(name){
+        //         console.info(`hai ${this.#name}`);
+        //     }
+        //     #sayBye(){
+        //         console.info(`dadah ${this.name}`);
+        //     }
+        //     say(name){
+        //         if (name) {
+        //             this.#sayHello(name);
+        //         } else {
+        //             this.#sayBye();
+        //         }
+        //     }
+        // }
+        // const nama1 = new cetakNama("Lamine");
+        // nama1.say("Akhtar");
+        // nama1.say();
+
+        //latian
+        // class car{
+        //     #fuel
+
+        //     constructor(brand, fuel, speed){
+        //         this.brand = brand;
+        //         this.fuel = fuel;
+        //         this.speed = speed;
+        //     }
+        //     drive(distance){
+        //         console.info(`${this.brand} berjalan sejauh ${distance} ke`);
+        //     }
+        //     refuel(amount){
+        //         if(amount <= 30){
+        //             this.fuel += amount;
+        //     }else {
+        //         console.info("kepenuhan");
+        //     }
+        // }
+        //     get fuel(){
+        //         return this.#fuel;
+        //     }
+        // }
+        // const mobil1 = new car("yamaha", 0, 0);
+        // console.info(`bensin`);
+
+        //nomer 2
+        class student{
+            #nis
+            #score
+
+            constructor(name, nis, grade, score){
+                this.name = name;
+                this.nis = nis;
+                this.grade =  grade;
+                this.score = score;
+            }
+            study(hours){
+                console.info(`${this.name} belajar selama ${hours} jam`);
+            }
+            tableExam(paints){
+                this.score = paints;
+            }
+            get nis(){
+                return this.#nis;
+            }
+
+            set nis(nomer){
+                return this.#nis;
+            }
+        }
+    </script>
+</body>
+</html>

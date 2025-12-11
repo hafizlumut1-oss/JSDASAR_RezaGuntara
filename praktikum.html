@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //nomer 1
+        // class Animal{
+        //     constructor(name, sound){
+        //         this.name = name;
+        //         this.sound = sound;
+        //     }
+        //     makeSound(){
+        //         console.info(`suara ${name} adalah ${sound}`);
+        //     }
+        // }
+        // class Dog extends Animal{
+        //     constructor(name, sound, breed){
+        //         super(name, sound);
+        //         this.breed = breed;
+        //     }
+        //     makeSound(){
+        //         console.info(`${this.name} ${this.breed} suaranya ${this.sound}`);
+        //     }
+        // }
+        // const dog = new Dog("Anjing","Gug","Kirik");
+        // dog.makeSound();
+
+        //nomer 2
+        // class Book{
+        //     constructor(title, author, year){
+        //         this.title = title;
+        //         this.author = author;
+        //         this.year = year;
+        //     }
+        //     bookDetails(){
+        //         console.info(`judul: ${this.title} author: ${this.author} tahun: ${this.tahun}`);
+        //     }
+        // }
+        // class Ebook extends Book{
+        //     constructor(title, author, year, harga){
+        //         super(title, year, harga);
+        //         this.harga = harga;
+        //     }
+        //     bookDetails(){
+        //         console.info(`judul: ${this.title} penerbit: ${this.author}  tahun: ${this.tahun} harga: ${this.harga}`);
+        //     }
+        // }
+
+        // const biografi = new Ebook("Mein Kampf", "Hitler", 1923, 50000);
+        // biografi.bookDetails();
+
+        //nomer 3
+        // class Employee{
+        //     constructor(nama, gaji){
+        //         this.nama = nama;
+        //         this.gaji = gaji;
+        //     }
+        //     hitungGaji(){
+        //         return this.gaji * 12;
+        //     }
+        // }
+        // class Manager extends Employee{
+        //     constructor(nama, gaji, departmen){
+        //         super(nama, gaji);
+        //         this.departmen = departmen;
+        //     }
+        //     hitungGaji(){
+        //         console.info(`Pegawai : ${this.nama}`);
+        //         console.info(`Gaji Bulanan : ${this.gaji}`);
+        //         console.info(`Manager : ${this.nama}`);
+        //         console.info(`Departemen : ${this.departmen}`);
+        //         console.info(`Bonus(10%) : ${this.gaji * 0.1}`);
+        //         const bebas = super.hitungGaji()*0.1;
+        //         console.info(`Gaji Tahunan : ${bebas}`);
+        //     }
+        // }
+        // const akhtar = new Manager("Akhtar", 50000000, "Garena");
+        // akhtar.hitungGaji();
+        // const ali  = new Manager("Ali", 60000000, "Riot");
+        // ali.hitungGaji();
+
+        //nomer 4
+        // class Product{
+        //     constructor(idproduk, nama, harga){
+        //         this.idproduk = idproduk;
+        //         this.nama = nama;
+        //         this.harga = harga;
+        //     }
+        //     totalharga(kuantitas){
+        //         console.info(`total dari ${this.nama} adalah ${this.idproduk * this.harga}`);
+        //     }
+        // }
+        // class elektronik extends Product{
+        //     constructor(idproduk, nama, harga, garansi){
+        //         super(idproduk, nama, harga);
+        //         this.garansi = garansi;
+        //     }
+        //     totalharga(kuantitas){
+        //         console.info(`${this.nama} jumlah barang: ${kuantitas}`);
+        //         console.info(`total nya ${this.harga * kuantitas} + ${this.garansi}`);
+        //     }
+        // }
+        // const laptop = new elektronik("3","Asus", 4000000, "3 Tahun");
+        // laptop.totalharga(5);
+
+        //nomer 5
+        class bankaccount{
+            constructor(norekening, namanasabah, saldo){
+                this.norekening = norekening;
+                this.namanasabah = namanasabah;
+                this.saldo = saldo;
+            }
+            menyetor(jumlah){
+                return this.saldo = this.saldo + jumlah;
+            }
+            menarik(jumlah){
+                return this.saldo = this.saldo - jumlah;
+            }
+            Transfer(jumlah, tujuan){
+                if(jumlah > this.saldo){
+                    console.info("Transfer tidak berhasil");
+                } else {
+                    console.info("Transfer berhasil");
+                }
+                this.saldo = this.saldo - jumlah;
+                tujuan.saldo = tujuan.saldo + jumlah;
+                return{
+                    pengirim: this.saldo,
+                    penerima: tujuan.saldo
+                }
+            }
+        }
+        const akunAli = new bankaccount("001", "Ali", 5000000);
+        const akunAkhtar = new bankaccount("002", "Akhtar", 5000000);
+        console.info(`saldo ali: ${akunAli.saldo}`);
+        console.info(`saldo akhtar: ${akunAkhtar.saldo}`);
+
+        akunAli.menarik(8000000);
+        console.info(`saldo Ali : ${akunAli.saldo} setelah menarik`);
+
+        akunAkhtar.menarik(200000);
+        console.info(`saldo Akhtar : ${akunAkhtar.saldo} setelah menarik`);
+
+        akunAli.Transfer(400000, akunAkhtar);
+        console.info(`saldo Ali: ${akunAli.saldo} setelah transfer`);
+        console.info(`saldo Akhtar : ${akunAkhtar.saldo} setelah transfer`);
+
+    </script>
+</body>
+</html>
